@@ -23,7 +23,7 @@ FMIEKAPNG 是一个安全的 APNG (Animated PNG) 解码桥接库，提供统一�
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/fengmingdev/FMIEKAPNG.git", from: "1.0.0")
+    .package(url: "https://github.com/fengmingdev/FMIEKAPNG.git", from: "1.0.1")
 ]
 ```
 
